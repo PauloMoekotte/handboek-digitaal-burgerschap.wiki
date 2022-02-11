@@ -1,5 +1,11 @@
-> Ongeduld en optimale besluitvorming
+> “The question of whether a decision, judgement, or memory is “correct” (in a normative way) is usually secondary to the question of whether that decision, judgement, or memory is helpful in the current situation.”
 
+Source: [Cognitive Bias Part 1](https://uxknowledgebase.com/cognitive-bias-part-1-8191decf703a) by Krisztina Szerovay
+
+
+## Ongeduld en optimale besluitvorming
+-------------------------------------
+>
 > Een belangrijk type beslisproces onder onzekerheid dat binnen de psychologie onderzocht wordt, is de perceptuele besluitvorming, waarbij een proefpersoon een interpretatie van ruizige sensorische informatie moet kiezen. Het wiskundige standaardmodel voor dit soort besluitprocessen neemt aan dat ongeduld geen rol speelt in de besluitvorming. In andere woorden, proefpersonen zullen altijd dezelfde hoeveelheid informatie voor een besluit eisen, onafhankelijk van de hoeveelheid tijd die ze al aan de besluitvorming hebben besteed. Een aantal neurowetenschappelijke studies hebben onlangs gesteld dat ongeduld echter tot een optimalere besluitvorming zal leiden; proefpersonen zullen dus minder informatie voor een besluit eisen, naarmate ze meer tijd aan een besluit hebben besteed.
 > 
 > Hoewel deze ongeduld-hypothese intuïtief lijkt, blijkt de theoretische en empirische ondersteuning zwakker te zijn dan door haar voorstanders beweerd wordt. Uit een bespreking van de literatuur blijkt immers dat er een aantal tekortkomingen zijn in zowel opzet en uitvoering van experimenten, alsmede in het gebruik van kwantitatieve modellen in de studies die de ongeduld-hypothese steunen. Verder laat een theoretische analyse zien dat ongeduld alleen bij hoge taakmoeilijkheid tot duidelijk optimaler gedrag leidt dan bij het standaardmodel. Daarbovenop kon een hier beschreven experiment de voorspelling van de ongeduld-hypothese, die stelt dat dat proefpersonen hun gedrag optimaal aan hun omgeving aanpassen, niet bevestigen. Samenvattend levert het standaardmodel, dat inmiddels veertig jaar oud is, dus nog steeds de beste beschrijving van perceptuele besluitvorming.
