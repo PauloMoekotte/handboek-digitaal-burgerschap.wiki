@@ -1,5 +1,7 @@
 Links naar relevante bronnen
 
+[Kritisch denken - Wikipedio](https://nl.wikipedia.org/wiki/Kritisch_denken)
+
 [Critical thinking - Wikipedia](https://en.wikipedia.org/wiki/Critical_thinking)
 
 [Critical thinking - Sciencedirect](https://www.sciencedirect.com/topics/psychology/critical-thinking#:~:text=Scriven%20and%20Paul4%20described,a%20guide%20to%20belief%20and)
