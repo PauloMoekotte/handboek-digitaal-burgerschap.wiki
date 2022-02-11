@@ -1,5 +1,5 @@
 Welkom bij de handboek-digitaal-burgerschap wiki!
 
-> Kritisch denken is misschien wel hét doel van onderwijs. Iedere beroepsbeoefenaar en burger moet een afgewogen oordeel kunnen vormen over relevante maatschappelijke vraagstukken. Online en offline
+> “The question of whether a decision, judgement, or memory is “correct” (_**in a normative way**_) is usually secondary to the question of whether that decision, judgement, or memory is helpful in the current situation.”
 
-Source: ['Digitaal%20burgerschap%20kan%20niet%20zonder%20kritisch%20denken%20over%20jezelf%2C%20de%20ander%20en%20de%20samenleving'%20-%20Kennisnet](https://www.kennisnet.nl/artikel/9535/digitaal-burgerschap-kan-niet-zonder-kritisch-denken-over-jezelf-de-ander-en-de-samenleving/) by @kennisnet
+Source: [Cognitive Bias Part 1](https://uxknowledgebase.com/cognitive-bias-part-1-8191decf703a) by Krisztina Szerovay
