@@ -1,6 +1,6 @@
 Links naar relevante bronnen
 
-[Kritisch denken - Wikipedio](https://nl.wikipedia.org/wiki/Kritisch_denken)
+[Kritisch denken - Wikipedia](https://nl.wikipedia.org/wiki/Kritisch_denken)
 
 [Critical thinking - University of Hongkong](https://philosophy.hku.hk/think/critical/)
 
